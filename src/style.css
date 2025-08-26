@@ -1,0 +1,14 @@
+canvas {
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+}
+
+h1 {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  color: white;
+}
